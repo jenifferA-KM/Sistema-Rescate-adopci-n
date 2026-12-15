@@ -1,0 +1,620 @@
+
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <!-- Configuración del documento -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+        content="Biblioteca de componentes reutilizables del Sistema de Gestión de Rescates Animales.">
+
+    <meta name="author" content="Sistema de Rescate Animal">
+
+    <title>Design System | Sistema de Rescate Animal</title>
+
+    <!-- Hoja de estilos principal -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- ENCABEZADO PRINCIPAL-->
+    <header class="header">
+        <div class="container header-content">
+
+            <div class="brand">
+                <span class="brand-icon" aria-hidden="true"></span>
+
+                <div>
+                    <h1>Rescate Animal "Don Jonas"</h1>
+                    <p>Sistema de Gestión de Rescates</p>
+                </div>
+            </div>
+
+
+        </div>
+    </header>
+
+
+    <!-- 
+         NAVEGACIÓN
+    = -->
+    <nav class="navigation" aria-label="Navegación de componentes">
+
+        <div class="container navigation-content">
+
+            <a href="#introduccion">Inicio</a>
+            <a href="#botones">Botones</a>
+            <a href="#formularios">Formularios</a>
+            <a href="#tarjetas">Tarjetas</a>
+            <a href="#alertas">Alertas y Badges</a>
+
+        </div>
+
+    </nav>
+
+
+    <!-- 
+         CONTENIDO PRINCIPAL
+    = -->
+    <main class="container main-content">
+
+
+        <!-- INTRODUCCIÓN -->
+        <section class="intro-section" id="introduccion">
+
+            <span class="section-tag">DESIGN SYSTEM</span>
+
+            <h2>Biblioteca de componentes UI</h2>
+
+            <p>
+                Bienvenido a la biblioteca de componentes del
+                Sistema de Gestión de Rescates Animales.
+
+                Este espacio reúne los elementos visuales
+                reutilizables que establecen la identidad
+                gráfica y la consistencia del proyecto.
+            </p>
+
+        </section>
+
+
+        <!-- 
+             1. BOTONES
+        = -->
+        <section class="component-section" id="botones">
+
+            <div class="section-heading">
+
+                <span class="section-number">01</span>
+
+                <div>
+                    <h2>Botones</h2>
+
+                    <p>
+                        Elementos interactivos utilizados para
+                        ejecutar acciones dentro del sistema.
+                    </p>
+                </div>
+
+            </div>
+
+
+            <div class="component-container">
+
+                <h3>Variantes de botones</h3>
+
+                <p class="component-description">
+                    Se presentan tres estilos de botones
+                    según el tipo de acción que representan.
+                </p>
+
+                <div class="button-group">
+
+                    <button class="btn btn-primary" type="button">
+                        Registrar rescate
+                    </button>
+
+                    <button class="btn btn-secondary" type="button">
+                        Consultar información
+                    </button>
+
+                    <button class="btn btn-danger" type="button">
+                        Eliminar registro
+                    </button>
+
+                </div>
+
+                <div class="component-note">
+                    <strong>Interacción:</strong>
+                    utiliza el cursor y el teclado para comprobar
+                    los estados hover y focus de los botones.
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- FORMULARIOS-->
+        <section class="component-section" id="formularios">
+
+            <div class="section-heading">
+
+                <span class="section-number">02</span>
+
+                <div>
+                    <h2>Formularios</h2>
+
+                    <p>
+                        Campos utilizados para ingresar y
+                        seleccionar información de los animales.
+                    </p>
+                </div>
+
+            </div>
+
+
+            <div class="component-container">
+
+                <h3>Campos de entrada</h3>
+
+                <p class="component-description">
+                    Ejemplo de formulario para registrar
+                    los datos de un animal rescatado.
+                </p>
+
+
+                <form class="rescue-form">
+
+                    <div class="form-grid">
+
+                        <!-- Campo de texto -->
+                        <div class="form-group">
+
+                            <label for="animal-name" class="form-label">
+                                Nombre del animal
+                                <span class="required-indicator"
+                                    aria-hidden="true">*</span>
+                            </label>
+
+                            <input
+                                type="text"
+                                id="animal-name"
+                                class="form-control"
+                                placeholder="Ej. Laya"
+                                required
+                            >
+
+                        </div>
+
+
+                        <!-- Lista desplegable -->
+                        <div class="form-group">
+
+                            <label for="animal-species" class="form-label">
+                                Especie
+                                <span class="required-indicator"
+                                    aria-hidden="true">*</span>
+                            </label>
+
+                            <select
+                                id="animal-species"
+                                class="form-control"
+                                required
+                            >
+
+                                <option value="">
+                                    Seleccionar especie
+                                </option>
+
+                                <option value="perro">Perro</option>
+
+                                <option value="gato">Gato</option>
+
+                                <option value="otro">Otro</option>
+
+                            </select>
+
+                        </div>
+
+
+                        <!-- Campo de ubicación -->
+                        <div class="form-group">
+
+                            <label for="animal-location" class="form-label">
+                                Ubicación del rescate
+                            </label>
+
+                            <input
+                                type="text"
+                                id="animal-location"
+                                class="form-control"
+                                placeholder="Ingrese la ubicación"
+                            >
+
+                        </div>
+
+
+                        <!-- Campo de urgencia -->
+                        <div class="form-group">
+
+                            <label for="case-urgency" class="form-label">
+                                Nivel de urgencia
+                            </label>
+
+                            <select
+                                id="case-urgency"
+                                class="form-control"
+                            >
+
+                                <option value="">
+                                    Seleccionar urgencia
+                                </option>
+
+                                <option value="alta">Alta</option>
+
+                                <option value="media">Media</option>
+
+                                <option value="baja">Baja</option>
+
+                            </select>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- Descripción -->
+                    <div class="form-group">
+
+                        <label for="case-description" class="form-label">
+                            Descripción del caso
+                        </label>
+
+                        <textarea
+                            id="case-description"
+                            class="form-control form-textarea"
+                            rows="4"
+                            placeholder="Describa la situación del animal..."
+                        ></textarea>
+
+                    </div>
+
+
+                    <div class="form-actions">
+
+                        <button class="btn btn-primary" type="button">
+                            Guardar ejemplo
+                        </button>
+
+                        <button class="btn btn-secondary" type="reset">
+                            Limpiar campos
+                        </button>
+
+                    </div>
+
+                </form>
+
+            </div>
+
+        </section>
+
+
+        <!-- TARJETAS-->
+        <section class="component-section" id="tarjetas">
+
+            <div class="section-heading">
+
+                <span class="section-number">03</span>
+
+                <div>
+                    <h2>Tarjetas (Cards)</h2>
+
+                    <p>
+                        Componentes utilizados para mostrar
+                        información organizada de los animales.
+                    </p>
+                </div>
+
+            </div>
+
+
+            <div class="card-grid">
+
+
+                <!-- TARJETA 1 -->
+                <article class="card">
+
+                    <div class="card-visual animal-dog"
+                        role="img"
+                        aria-label="Ilustración de un perro rescatado">
+
+                        <span aria-hidden="true">🐕</span>
+
+                    </div>
+
+                    <div class="card-body">
+
+                        <div class="card-top">
+
+                            <span class="badge badge-high">
+                                Urgencia alta
+                            </span>
+
+                            <span class="case-number">
+                                CASO #001
+                            </span>
+
+                        </div>
+
+                        <h3 class="card-title">Caramelo</h3>
+
+                        <p class="card-text">
+                            <strong>Especie:</strong> Perro
+                        </p>
+
+                        <p class="card-text">
+                            <strong>Ubicación:</strong> Parque central
+                        </p>
+
+                        <p class="card-description">
+                            Animal abandonado en situación
+                            de vulnerabilidad. Requiere atención.
+                        </p>
+
+                        <button class="btn btn-primary btn-block"
+                            type="button">
+                            Ver información
+                        </button>
+
+                    </div>
+
+                </article>
+
+
+                <!-- TARJETA 2 -->
+                <article class="card">
+
+                    <div class="card-visual animal-cat"
+                        role="img"
+                        aria-label="Ilustración de una tortuga rescatado">
+
+                        <span aria-hidden="true">🐢</span>
+
+                    </div>
+
+                    <div class="card-body">
+
+                        <div class="card-top">
+
+                            <span class="badge badge-medium">
+                                Urgencia media
+                            </span>
+
+                            <span class="case-number">
+                                CASO #002
+                            </span>
+
+                        </div>
+
+                        <h3 class="card-title">Tortuga</h3>
+
+                        <p class="card-text">
+                            <strong>Especie:</strong> Tortuga
+                        </p>
+
+                        <p class="card-text">
+                            <strong>Ubicación:</strong> Cerca del puente del Rio Blanco
+                        </p>
+
+                        <p class="card-description">
+                            Animal rescatado que necesita
+                            valoración y seguimiento.
+                        </p>
+
+                        <button class="btn btn-primary btn-block"
+                            type="button">
+                            Ver información
+                        </button>
+
+                    </div>
+
+                </article>
+
+
+                <!-- TARJETA 3 -->
+                <article class="card">
+
+                    <div class="card-visual animal-other"
+                        role="img"
+                        aria-label="Ilustración de otro animal rescatado">
+
+                        <span aria-hidden="true">🐈</span>
+
+                    </div>
+
+                    <div class="card-body">
+
+                        <div class="card-top">
+
+                            <span class="badge badge-high">
+                                Urgencia Alta
+                            </span>
+
+                            <span class="case-number">
+                                CASO #003
+                            </span>
+
+                        </div>
+
+                        <h3 class="card-title">Blue</h3>
+
+                        <p class="card-text">
+                            <strong>Especie:</strong> Perro
+                        </p>
+
+                        <p class="card-text">
+                            <strong>Ubicación:</strong> En la tienda del Señor Morales
+                        </p>
+
+                        <p class="card-description">
+                            Animal atropellado, sin dueño.
+                        </p>
+
+                        <button class="btn btn-primary btn-block"
+                            type="button">
+                            Ver información
+                        </button>
+
+                    </div>
+
+                </article>
+
+
+            </div>
+
+        </section>
+
+
+        <!-- ALERTAS Y BADGES-->
+        <section class="component-section" id="alertas">
+
+            <div class="section-heading">
+
+                <span class="section-number">04</span>
+
+                <div>
+                    <h2>Alertas y Badges</h2>
+
+                    <p>
+                        Etiquetas visuales que permiten identificar
+                        la urgencia y el estado de cada rescate.
+                    </p>
+                </div>
+
+            </div>
+
+
+            <!-- BADGES -->
+            <div class="component-container">
+
+                <h3>Indicadores de urgencia</h3>
+
+                <p class="component-description">
+                    Los colores permiten reconocer rápidamente
+                    el nivel de prioridad de cada caso.
+                </p>
+
+                <div class="badge-group">
+
+                    <span class="badge badge-high">
+                        Alta
+                    </span>
+
+                    <span class="badge badge-medium">
+                        Media
+                    </span>
+
+                    <span class="badge badge-low">
+                        Baja
+                    </span>
+
+                </div>
+
+                <hr class="component-divider">
+
+
+                <!-- ESTADOS -->
+                <h3>Estados de rescate</h3>
+
+                <div class="badge-group">
+
+                    <span class="badge badge-success">
+                        Rescate completado
+                    </span>
+
+                    <span class="badge badge-info">
+                        En seguimiento
+                    </span>
+
+                    <span class="badge badge-warning">
+                        Pendiente
+                    </span>
+
+                </div>
+
+            </div>
+
+
+            <!-- ALERTAS -->
+            <div class="component-container">
+
+                <h3>Mensajes de alerta</h3>
+
+                <p class="component-description">
+                    Mensajes informativos para comunicar
+                    situaciones importantes del sistema.
+                </p>
+
+
+                <div class="alert alert-success" role="status">
+
+                    <strong>Operación exitosa:</strong>
+                    el registro del rescate se ha completado
+                    correctamente.
+
+                </div>
+
+
+                <div class="alert alert-warning" role="status">
+
+                    <strong>Advertencia:</strong>
+                    existen casos pendientes de seguimiento.
+
+                </div>
+
+
+                <div class="alert alert-danger" role="alert">
+
+                    <strong>Atención:</strong>
+                    se requiere revisar un caso de urgencia alta.
+
+                </div>
+
+
+                <div class="alert alert-info" role="status">
+
+                    <strong>Información:</strong>
+                    el sistema cuenta con nuevos registros de rescate.
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+    </main>
+
+
+    <!-- PIE DE PÁGINA-->
+    <footer class="footer">
+
+        <div class="container">
+
+            <p>Contacto: ra.donjonas55gmail.com</p>
+
+            <p class="footer-note">
+                &copy; 2026 Sistema de Gestión de Rescates Animales "Don Jonas"</p>
+
+        </div>
+
+    </footer>
+
+
+</body>
+
+</html>
