@@ -958,3 +958,293 @@ img {
     }
 
 }
+
+
+/* 
+   DISEÑO RESPONSIVE - SISTEMA DE RESCATE
+    */
+
+/* Ajustes generales */
+body {
+    min-width: 320px;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+/* Encabezado y navegación */
+.header-content {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.main-nav ul {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.main-nav a {
+    display: block;
+    padding: 10px 14px;
+    color: #263238;
+    text-decoration: none;
+    border-radius: 6px;
+    transition: background-color 0.3s ease;
+}
+
+.main-nav a:hover,
+.main-nav a:focus {
+    background-color: var(--color-primary-dark);
+    color: var(--color-white);
+}
+
+/* Contenido principal */
+.main-content {
+    width: min(1100px, 92%);
+    margin: 0 auto;
+    padding: 35px 0;
+}
+
+.section {
+    margin-bottom: 35px;
+}
+
+.section-title {
+    margin-bottom: 12px;
+    color: var(--color-text);
+}
+
+.section-description {
+    line-height: 1.6;
+}
+
+/* Acciones rápidas */
+.quick-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 20px;
+}
+
+/* Tarjetas del Dashboard */
+.dashboard-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+    margin-top: 25px;
+}
+
+.summary-card {
+    padding: 24px;
+    background-color: var(--color-white);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-sm);
+}
+
+.summary-number {
+    margin: 12px 0;
+    font-size: 2rem;
+    font-weight: bold;
+    color: var(--color-primary-dark);
+}
+
+.summary-description {
+    line-height: 1.5;
+    color: var(--color-muted);
+}
+
+/* Tablas adaptables */
+.table-container {
+    width: 100%;
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+/* Pie de página */
+.footer {
+    text-align: center;
+    padding: 25px 15px;
+}
+
+/* 
+   TABLETS - Hasta 900px
+    */
+
+@media (max-width: 900px) {
+    .dashboard-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* 
+   MÓVILES - Hasta 768px
+    */
+
+@media (max-width: 768px) {
+    .header-content {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .main-nav {
+        width: 100%;
+    }
+
+    .main-nav ul {
+        flex-direction: column;
+        width: 100%;
+        gap: 5px;
+    }
+
+    .main-nav li,
+    .main-nav a {
+        width: 100%;
+    }
+
+    .dashboard-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .quick-actions {
+        flex-direction: column;
+    }
+
+    .quick-actions .btn {
+        width: 100%;
+    }
+
+    .main-content {
+        padding: 25px 0;
+    }
+
+    .form-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .rescue-form,
+    .form-control,
+    .form-textarea {
+        width: 100%;
+        max-width: 100%;
+    }
+
+    table {
+        min-width: 600px;
+    }
+}
+
+/* 
+   MÓVILES PEQUEÑOS - Hasta 480px
+    */
+
+@media (max-width: 480px) {
+    .brand h1 {
+        font-size: 1.4rem;
+    }
+
+    .summary-card {
+        padding: 18px;
+    }
+
+    .summary-number {
+        font-size: 1.7rem;
+    }
+
+    .btn {
+        width: 100%;
+    }
+}
+
+/* ENCABEZADO CON NAVEGACIÓN CENTRADA */
+
+.header-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    gap: 12px;
+}
+
+/* Nombre y descripción */
+.brand {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 6px;
+}
+
+.brand h1 {
+    margin: 0;
+    text-align: center;
+}
+
+.brand p {
+    margin: 0;
+    text-align: center;
+}
+
+/* Navegación centrada debajo del nombre */
+.main-nav {
+    width: 100%;
+}
+
+.main-nav ul {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.main-nav a {
+    text-align: center;
+}
+
+
+/* 
+   FOOTER AL FINAL DE LA PANTALLA
+    */
+
+html,
+body {
+    min-height: 100%;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+.header {
+    flex-shrink: 0;
+}
+
+.main-content {
+    flex: 1;
+}
+
+.footer {
+    margin-top: auto;
+    flex-shrink: 0;
+}
+
