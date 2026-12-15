@@ -1338,3 +1338,225 @@ body {
         gap: 14px;
     }
 }
+
+
+
+/* 
+   TABLA DE CASOS REGISTRADOS
+    */
+
+.table-container {
+    width: 100%;
+    overflow-x: auto;
+    margin-top: 25px;
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-md);
+    background-color: var(--color-white);
+}
+
+.rescue-table {
+    width: 100%;
+    min-width: 760px;
+    border-collapse: collapse;
+    text-align: left;
+}
+
+.rescue-table caption {
+    padding: 16px;
+    font-weight: bold;
+    text-align: left;
+    color: var(--color-text);
+}
+
+.rescue-table th {
+    padding: 14px;
+    background-color: var(--color-primary);
+    color: var(--color-text);
+    white-space: nowrap;
+}
+
+.rescue-table td {
+    padding: 14px;
+    border-bottom: 1px solid var(--color-border);
+}
+
+.rescue-table tbody tr:nth-child(even) {
+    background-color: var(--color-background);
+}
+
+.rescue-table tbody tr:hover {
+    background-color: #F1E9D5;
+}
+
+.rescue-table tbody tr:last-child td {
+    border-bottom: none;
+}
+
+@media (max-width: 768px) {
+    .table-container {
+        overflow-x: auto;
+    }
+
+    .rescue-table {
+        min-width: 760px;
+    }
+}
+
+
+/* 
+   INDICADORES DE NIVEL DE URGENCIA
+    */
+
+.urgency-badge {
+    display: inline-block;
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-size: 0.85rem;
+    font-weight: bold;
+    text-align: center;
+    white-space: nowrap;
+}
+
+.urgency-high {
+    color: #842029;
+    background-color: #F8D7DA;
+}
+
+.urgency-medium {
+    color: #664D03;
+    background-color: #FFF3CD;
+}
+
+.urgency-low {
+    color: #0F5132;
+    background-color: #D1E7DD;
+}
+
+
+
+/* 
+   TARJETAS DE ESTADOS DE LOS RESCATES
+    */
+
+.states-section {
+    margin-top: 45px;
+}
+
+.states-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 20px;
+    margin-top: 24px;
+}
+
+.state-card {
+    padding: 22px;
+    background-color: var(--color-white);
+    border: 1px solid var(--color-border);
+    border-left: 5px solid var(--color-secondary);
+    border-radius: var(--radius-md);
+    box-shadow: var(--shadow-sm);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.state-card:hover {
+    transform: translateY(-4px);
+    box-shadow: var(--shadow-md);
+}
+
+.state-icon {
+    display: block;
+    margin-bottom: 12px;
+    font-size: 1.8rem;
+}
+
+.state-card h3 {
+    margin-bottom: 10px;
+    color: var(--color-text);
+}
+
+.state-card p {
+    margin: 0;
+    color: var(--color-muted);
+    line-height: 1.5;
+}
+
+/* Colores de los estados */
+
+.state-rescued {
+    border-left-color: var(--color-secondary);
+}
+
+.state-treatment {
+    border-left-color: var(--color-danger);
+}
+
+.state-recovery {
+    border-left-color: var(--color-warning);
+}
+
+.state-adoption {
+    border-left-color: var(--color-success);
+}
+
+.state-adopted {
+    border-left-color: var(--color-info);
+}
+
+/* Adaptación para tablets */
+
+@media (max-width: 900px) {
+    .states-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+/* Adaptación para celulares */
+
+@media (max-width: 550px) {
+    .states-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .state-card {
+        padding: 18px;
+    }
+}
+
+
+/* Colores de los estados en la tabla */
+.state-badge {
+    display: inline-block;
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-size: 0.85rem;
+    font-weight: bold;
+    text-align: center;
+    white-space: nowrap;
+}
+
+.state-rescued {
+    color: #664D03;
+    background: #FFF3CD;
+}
+
+.state-treatment {
+    color: #842029;
+    background: #F8D7DA;
+}
+
+.state-recovery {
+    color: #664D03;
+    background: #FFF3CD;
+}
+
+.state-adoption {
+    color: #0F5132;
+    background: #D1E7DD;
+}
+
+.state-adopted {
+    color: #055160;
+    background: #CFF4FC;
+}
+

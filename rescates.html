@@ -1,99 +1,179 @@
+
 <!DOCTYPE html>
 <html lang="es">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Casos registrados | Rescate Animal</title>
+    <link rel="stylesheet" href="UI-Kit/style.css">
 </head>
 <body>
 
-    <header>
-        <h1>Rescate Animal "Don Jonas"</h1>
-        <p>Sistema de gestión de casos del refugio</p>
+    <!-- ENCABEZADO -->
+    <header class="header">
+        <div class="container header-content">
 
-        <nav aria-label="Navegación principal">
-            <ul>
-                <li><a href="index.html">Inicio</a></li>
-                <li><a href="reportar.html">Reportar rescate</a></li>
-                <li><a href="rescates.html" aria-current="page">Casos registrados</a></li>
-            </ul>
-        </nav>
+            <div class="brand">
+                <h1>Rescate Animal "Don Jonas"</h1>
+                <p>Sistema de gestión de casos del refugio animal</p>
+            </div>
+
+            <nav class="main-nav" aria-label="Navegación principal">
+                <ul>
+                    <li><a href="index.html">Inicio</a></li>
+                    <li><a href="reportar.html">Reportar rescate</a></li>
+                    <li><a href="rescates.html" aria-current="page">Casos registrados</a></li>
+                </ul>
+            </nav>
+
+        </div>
     </header>
 
-    <main>
-        <section>
-            <h2>Casos de rescate registrados</h2>
+    <!-- CONTENIDO PRINCIPAL -->
+    <main class="main-content">
 
-            <p>
+        <section class="section">
+
+            <h2 class="section-title">Casos de rescate registrados</h2>
+
+            <p class="section-description">
                 Consulta los casos registrados y el estado de atención
                 de cada animal.
             </p>
 
-            <p>
-                <a href="reportar.html">Registrar un nuevo caso</a>
+            <p class="quick-actions">
+                <a class="btn btn-primary" href="reportar.html">
+                    Registrar un nuevo caso
+                </a>
             </p>
 
-            <table>
-                <caption>Listado de casos de rescate</caption>
+            <!-- TABLA DE ANIMALES -->
+            <div class="table-container">
 
-                <thead>
-                    <tr>
-                        <th scope="col">Código</th>
-                        <th scope="col">Nombre o descripción</th>
-                        <th scope="col">Especie</th>
-                        <th scope="col">Urgencia</th>
-                        <th scope="col">Responsable</th>
-                        <th scope="col">Estado</th>
-                    </tr>
-                </thead>
+                <table class="rescue-table">
+                    <caption>Listado de casos de rescate</caption>
 
-                <tbody>
-                    <tr>
-                        <td>RA-001</td>
-                        <td>Perro encontrado en el parque</td>
-                        <td>Perro</td>
-                        <td>Alta</td>
-                        <td>Dr. Luis Pérez</td>
-                        <td>En tratamiento</td>
-                    </tr>
+                    <thead>
+                        <tr>
+                            <th scope="col">Código</th>
+                            <th scope="col">Nombre o descripción</th>
+                            <th scope="col">Especie</th>
+                            <th scope="col">Urgencia</th>
+                            <th scope="col">Responsable</th>
+                            <th scope="col">Estado</th>
+                        </tr>
+                    </thead>
 
-                    <tr>
-                        <td>RA-002</td>
-                        <td>Gata rescatada de una vivienda</td>
-                        <td>Gato</td>
-                        <td>Media</td>
-                        <td>Ana Torres</td>
-                        <td>En recuperación</td>
-                    </tr>
+                    <tbody>
+                        <tr>
+                            <td>RA-001</td>
+                            <td>Perro encontrado en el parque</td>
+                            <td>Perro</td>
+                            <td><span class="urgency-badge urgency-high">Alta</span></td>
+                            <td>Dr. Luis Pérez</td>
+                            <td><span class="state-badge state-treatment">En tratamiento</span></td>
+                        </tr>
 
-                    <tr>
-                        <td>RA-003</td>
-                        <td>Ave silvestre encontrada</td>
-                        <td>Fauna silvestre</td>
-                        <td>Baja</td>
-                        <td>Equipo de fauna</td>
-                        <td>Disponible para adopción</td>
-                    </tr>
-                </tbody>
-            </table>
+                        <tr>
+                            <td>RA-002</td>
+                            <td>Gata rescatada de una vivienda</td>
+                            <td>Gato</td>
+                            <td><span class="urgency-badge urgency-medium">Media</span></td>
+                            <td>Ana Torres</td>
+                            <td><span class="state-badge state-recovery">En recuperación</span></td>
+                        </tr>
+
+                        <tr>
+                            <td>RA-003</td>
+                            <td>Tortuga encontrada en una carretera</td>
+                            <td>Tortuga</td>
+                            <td><span class="urgency-badge urgency-high">Alta</span></td>
+                            <td>Equipo de rescate</td>
+                            <td><span class="state-badge state-treatment">En tratamiento</span></td>
+                        </tr>
+
+                        <tr>
+                            <td>RA-004</td>
+                            <td>Conejo rescatado de un terreno</td>
+                            <td>Conejo</td>
+                            <td><span class="urgency-badge urgency-low">Baja</span></td>
+                            <td>María López</td>
+                            <td><span class="state-badge state-adoption">Disponible para adopción</span></td>
+                        </tr>
+
+                        <tr>
+                            <td>RA-005</td>
+                            <td>Oso perezoso encontrado en una zona rural</td>
+                            <td>Oso perezoso</td>
+                            <td><span class="urgency-badge urgency-medium">Media</span></td>
+                            <td>Equipo de fauna</td>
+                            <td><span class="state-badge state-adopted">Adoptado</span></td>
+                        </tr>
+                    </tbody>
+
+                </table>
+
+            </div>
+
         </section>
 
-        <section>
-            <h2>Estados posibles de un caso</h2>
+        <!-- ESTADOS DE LOS CASOS -->
+        
+<section class="section states-section">
 
-            <ul>
-                <li>Rescatado</li>
-                <li>En tratamiento</li>
-                <li>En recuperación</li>
-                <li>Disponible para adopción</li>
-                <li>Adoptado</li>
-            </ul>
-        </section>
-    </main>
+    <h2 class="section-title">Estados posibles de un caso</h2>
 
-    <footer>
-        <p>Contacto: ra.donjonas55@gmail.com</p>
-        <p>&copy; 2026 Sistema de Gestión de Rescates Animales "Don Jonas"</p>
+    <p class="section-description">
+        Conoce las diferentes etapas del proceso de atención
+        de los animales rescatados.
+    </p>
+
+    <div class="states-grid">
+
+        <article class="state-card state-rescued">
+            <span class="state-icon"></span>
+            <h3>Rescatado</h3>
+            <p>Animal ingresado al refugio y registrado en el sistema.</p>
+        </article>
+
+        <article class="state-card state-treatment">
+            <span class="state-icon"></span>
+            <h3>En tratamiento</h3>
+            <p>Recibe atención médica y cuidados especializados.</p>
+        </article>
+
+        <article class="state-card state-recovery">
+            <span class="state-icon"></span>
+            <h3>En recuperación</h3>
+            <p>Se encuentra en proceso de recuperación y bienestar.</p>
+        </article>
+
+        <article class="state-card state-adoption">
+            <span class="state-icon"></span>
+            <h3>Disponible para adopción</h3>
+            <p>Está preparado para encontrar una familia responsable.</p>
+        </article>
+
+        <article class="state-card state-adopted">
+            <span class="state-icon"></span>
+            <h3>Adoptado</h3>
+            <p>Ha encontrado un nuevo hogar.</p>
+        </article>
+
+    </div>
+
+</section>
+
+</main>
+
+
+    <!-- PIE DE PÁGINA -->
+    <footer class="footer">
+        <div class="container">
+            <p>Contacto: ra.donjonas55@gmail.com</p>
+            <p>&copy; 2026 Sistema de Gestión de Rescates Animales "Don Jonas"</p>
+        </div>
+    
     </footer>
 
 </body>
